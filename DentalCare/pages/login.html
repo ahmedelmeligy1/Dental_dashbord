@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DentalCare — Login</title>
+<link rel="stylesheet" href="../css/shared.css">
+<link rel="stylesheet" href="../css/login.css">
+</head>
+<body class="login-body">
+
+<div class="login-wrapper">
+
+  <!-- Left Panel -->
+  <div class="login-panel">
+    <div class="login-brand">
+      <div class="brand-icon">🦷</div>
+      <span class="brand-name">DentalCare</span>
+    </div>
+
+    <div class="login-heading">
+      <h2>Welcome back</h2>
+      <p>Sign in to access the dashboard</p>
+    </div>
+
+    <div class="form-field">
+      <label>Username</label>
+      <input class="form-input" type="text" id="login-user" placeholder="admin" autocomplete="username">
+    </div>
+
+    <div class="form-field" style="margin-top:14px;">
+      <label>Password</label>
+      <div class="pass-wrap">
+        <input class="form-input" type="password" id="login-pass" placeholder="Enter your password" autocomplete="current-password">
+        <span class="pass-toggle" onclick="togglePass()">👁</span>
+      </div>
+    </div>
+
+    <div class="login-alert" id="login-alert">
+      ❌ Incorrect username or password.
+    </div>
+
+    <button class="btn-login" id="login-btn" onclick="doLogin()">Sign in →</button>
+  </div>
+
+  <!-- Right Banner -->
+  <div class="login-banner">
+    <div class="banner-content">
+      <div class="banner-logo">🦷</div>
+      <div class="banner-title">DentalCare Pro</div>
+      <div class="banner-sub">Manage your clinic with ease.<br>Patients, appointments &amp; more.</div>
+      <div class="banner-stats">
+        <div class="bstat"><div class="bstat-val">2,847</div><div class="bstat-lbl">👥 Total Patients</div></div>
+        <div class="bstat"><div class="bstat-val">1,234</div><div class="bstat-lbl">📅 Appointments</div></div>
+        <div class="bstat"><div class="bstat-val">6</div><div class="bstat-lbl">👨‍⚕️ Active Doctors</div></div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script src="../js/login.js"></script>
+</body>
+</html>
